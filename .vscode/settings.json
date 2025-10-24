@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "typeinfo": "cpp",
+        "*.tpp": "cpp",
+        "lvgl.h": "c",
+        "screens.h": "c",
+        "chrono": "c",
+        "eez-flow.h": "c"
+    }
+}
